@@ -72,11 +72,3 @@ If `mng` is installed somewhere in your `PATH`, you can just use:
 mng convert input.mp4 output.mng
 mng view output.mng
 ```
-
-## Warning
-
-MNG is **not** meant to replace PNG, WebP, MP4, etc.
-
-It's currently extremely inefficient because frames are stored as raw RGBA data, so even a small video can produce a massive file.
-
-That's kind of the point.
