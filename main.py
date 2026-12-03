@@ -143,7 +143,7 @@ def view(path: str):
 
 
 @app.command()
-def convert(input_path: str, output_path: str, fps: int = 30):
+def convert(input_path: str, output_path: str, fps: int = typer.Option(30, "--fps", "-f")):
     if not 0 <= fps <= 255:
         raise ValueError("FPS must be between 0 and 255")
 
